@@ -1,18 +1,20 @@
 <svg
   xmlns="http://www.w3.org/2000/svg"
   viewBox="0 0 64 64"
+  fill="#141414"
   role="img"
   aria-labelledby="favicon-title favicon-description"
 >
-  <title id="favicon-title">Gregor Sternat</title>
-  <desc id="favicon-description">A geometric uppercase G in white on black.</desc>
-  <rect width="64" height="64" rx="20" fill="#09090b" />
-  <path
-    d="M47 18a21 21 0 1 0 0 28V34H34"
-    fill="none"
-    stroke="#fff"
-    stroke-width="7"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
+  <title id="favicon-title">Grégor Sternat</title>
+  <desc id="favicon-description">A G that dissolves into four dots at the upper right.</desc>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      :root { fill: #f5f5f5; }
+    }
+  </style>
+  <path d="M36 2.27A30 30 0 1 0 62 32V28H28V40H45.86A16 16 0 1 1 36 16.51Z" />
+  <circle cx="46" cy="18" r="5.5" />
+  <circle cx="46" cy="6" r="4" />
+  <circle cx="58" cy="18" r="4" />
+  <circle cx="58" cy="6" r="2.5" />
 </svg>
