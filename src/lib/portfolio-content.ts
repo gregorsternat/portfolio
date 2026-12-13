@@ -1,178 +1,96 @@
-export type Project = {
-  name: string
-  description: string
-  role: string
-  year: number
-  href: string
-  repositoryHref?: string
-}
-
-export type Experience = {
-  company: string
-  role: string
-  period: string
-  location: string
-  description: string
-  href?: string
-}
-
-export type Education = {
-  institution: string
-  degree: string
-  period: string
-  description: string
-  href: string
-}
-
-export type StackGroup = {
-  label: string
-  items: readonly string[]
-}
-
-type PortfolioContent = {
-  identity: {
-    shortName: string
-    fullName: string
-  }
-  contactEmail: string
-  introduction: readonly string[]
-  experience: readonly Experience[]
-  education: readonly Education[]
-  stack: readonly StackGroup[]
-  projects: readonly Project[]
-  socialLinks: {
-    github: string
-    repositories: string
-    linkedin: string
-    twitter: string
-  }
-}
-
-export const portfolioContent = {
-  identity: {
-    shortName: "gregor",
-    fullName: "Gregor Sternat",
+export const projects = [
+  {
+    id: "keyglass",
+    name: "Keyglass",
+    description:
+      "A Mac app and CLI that let you use API keys without storing them in project files.",
+    stack: "Swift, SwiftUI",
+    href: "https://keyglass.dev/",
   },
-  contactEmail: "gregor.sternat@epitech.eu",
-  introduction: [
-    "I'm Gregor, a fourth-year software engineering student at Epitech based in Paris.",
-    "I have production experience across backend systems, cloud infrastructure, AI-powered applications, and full-stack development.",
-    "I'm interested in scalable software architectures, reliable systems, and developer tooling.",
-  ],
-  experience: [
-    {
-      company: "Davai",
-      role: "Freelance Full-stack Developer",
-      period: "Late Aug 2026 — Present",
-      location: "Paris, France",
-      description:
-        "Design and ship end-to-end products across backend, frontend, mobile, and AWS cloud infrastructure, including AI-powered monitoring and internal automation platforms.",
-      href: "https://davai.co/",
-    },
-    {
-      company: "Davai",
-      role: "Full-stack Developer Intern",
-      period: "Apr 2026 — Aug 2026",
-      location: "Paris, France",
-      description:
-        "Designed and shipped end-to-end products across backend, frontend, mobile, and AWS cloud infrastructure, including AI-powered monitoring and internal automation platforms.",
-      href: "https://davai.co/",
-    },
-    {
-      company: "Kiln",
-      role: "Freelance Back-end Developer",
-      period: "Sep 2025 — Feb 2026",
-      location: "Paris, France",
-      description:
-        "Developed production Go services and real-time blockchain sentinels, optimizing distributed systems for performance, scalability, and reliability.",
-      href: "https://www.kiln.fi/",
-    },
-    {
-      company: "PoC Innovation",
-      role: "R&D Engineer",
-      period: "Apr 2024 — Sep 2025",
-      location: "Île-de-France, France",
-      description:
-        "Designed and developed proof-of-concept web and blockchain applications with Next.js, Nuxt.js, Solidity, and Rust.",
-      href: "https://poc-innovation.fr/",
-    },
-    {
-      company: "Epitech",
-      role: "Teaching Assistant (Astek / AER)",
-      period: "Feb 2025 — Jul 2025",
-      location: "Le Kremlin-Bicêtre, France",
-      description:
-        "Mentored students in software engineering fundamentals and best practices, including project reviews, debugging, and technical guidance.",
-      href: "https://www.epitech.eu/",
-    },
-    {
-      company: "Kiln",
-      role: "Back-end Developer Intern",
-      period: "Jul 2024 — Dec 2024",
-      location: "Paris, France",
-      description:
-        "Processed real-time blockchain events, contributed to production Go services, and participated in deployments and maintenance.",
-      href: "https://www.kiln.fi/",
-    },
-  ],
-  education: [
-    {
-      institution: "Epitech",
-      degree: "Information Technology Expert Degree",
-      period: "Oct 2023 — Jul 2028",
-      description: "Software Engineering Curriculum",
-      href: "https://www.epitech.eu/",
-    },
-  ],
-  stack: [
-    {
-      label: "Languages",
-      items: ["Go", "TypeScript", "Swift", "Python", "Rust", "C++", "C"],
-    },
-    {
-      label: "Technologies",
-      items: [
-        "AWS",
-        "AppKit",
-        "Docker",
-        "PostgreSQL",
-        "Next.js",
-        "Nuxt.js",
-        "Expo (React Native)",
-      ],
-    },
-  ],
-  projects: [
-    {
-      name: "Gradavia",
-      description:
-        "An interactive platform for exploring and comparing French higher education admissions data, with Parcoursup statistics, historical trends, and source-backed indicators.",
-      role: "Rust · Next.js · PostgreSQL",
-      year: 2026,
-      href: "https://gradavia.com/",
-      repositoryHref: "https://github.com/gregorsternat/gradavia",
-    },
-    {
-      name: "Keyglass",
-      description:
-        "A native, local-first macOS workspace that keeps developer secrets in Apple Keychain and makes them available through a signed CLI.",
-      role: "Swift · SwiftUI · Apple Keychain",
-      year: 2026,
-      href: "https://keyglass.dev",
-    },
-    {
-      name: "Raytracer",
-      description:
-        "A CPU-based ray tracer built in C++20, with configurable scenes and a plugin architecture for geometric primitives, materials, and lighting.",
-      role: "C++20 · SFML",
-      year: 2025,
-      href: "https://github.com/gregorsternat/raytracer",
-    },
-  ],
-  socialLinks: {
-    github: "https://github.com/gregorsternat",
-    repositories: "https://github.com/gregorsternat?tab=repositories",
-    linkedin: "https://www.linkedin.com/in/gr%C3%A9gor-sternat-48895727a",
-    twitter: "https://x.com/boubou1822_",
+  {
+    id: "dexera",
+    name: "Dexera",
+    description:
+      "A trading app that brings trades and portfolio performance across multiple wallets into one view.",
+    stack: "Rust, Next.js, Cloudflare Workers",
+    href: "https://github.com/dexera-hq/dexera",
   },
-} satisfies PortfolioContent
+  {
+    id: "gradavia",
+    name: "Gradavia",
+    description:
+      "A tool for comparing degree programs in France and tracking how admissions change over time.",
+    stack: "Rust, PostgreSQL, Next.js",
+    href: "https://github.com/gregorsternat/gradavia",
+  },
+]
+
+export const experience = [
+  {
+    id: "davai",
+    company: "Davai",
+    href: "https://davai.co/",
+    role: "Full-stack developer",
+    terms: [
+      { label: "Internship", period: "Apr – Aug 2026" },
+      { label: "Freelance", period: "Aug 2026 – Present" },
+    ],
+    work: [
+      "I built the entire software stack for a connected baby monitor, from the React Native app to the Go backend and AWS infrastructure.",
+      "I also developed a B2B ordering platform integrated with Salesforce.",
+      "For the engineering team, I built a system that uses AI agents to investigate production incidents and fix the underlying bugs.",
+    ],
+  },
+  {
+    id: "kiln",
+    company: "Kiln",
+    href: "https://www.kiln.fi/",
+    role: "Backend developer",
+    terms: [
+      { label: "Internship", period: "Jul – Dec 2024" },
+      { label: "Freelance", period: "Sep 2025 – Feb 2026" },
+    ],
+    work: [
+      "I designed and ran Go services that help Kiln’s engineers spot problems with blockchain validators in real time.",
+    ],
+  },
+  {
+    id: "epitech",
+    company: "Epitech",
+    href: "https://www.epitech.eu/",
+    role: "Teaching assistant",
+    terms: [{ label: "Internship", period: "Feb – Jul 2025" }],
+    work: [
+      "I mentored software engineering students through code reviews and debugging sessions.",
+    ],
+  },
+  {
+    id: "poc-innovation",
+    company: "PoC Innovation",
+    href: "https://poc-innovation.fr/",
+    role: "R&D engineer",
+    terms: [{ label: null, period: "Apr 2024 – Sep 2025" }],
+    work: [
+      "I built an esports oracle in Go and Solidity and worked on account security for a crypto wallet.",
+    ],
+  },
+]
+
+export const epitech = {
+  id: "epitech",
+  institution: "Epitech",
+  href: "https://www.epitech.eu/",
+  degree: "Software engineering",
+  period: "2023–2028 (expected)",
+}
+
+export const education = [
+  epitech,
+  {
+    id: "ecst",
+    institution: "Lycée Campus Sainte-Thérèse",
+    href: "https://www.ecst.org/",
+    degree: "French Baccalaureate with high honors",
+    period: "2023",
+  },
+]
