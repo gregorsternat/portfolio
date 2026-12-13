@@ -1,0 +1,92 @@
+% Public build: tectonic -o public resume/gregor-sternat.tex
+% For applications, define \phone in a private wrapper before \input.
+\documentclass[10pt,a4paper]{article}
+\usepackage[left=18mm,right=18mm,top=17mm,bottom=14mm]{geometry}
+\usepackage{fontspec,xcolor,hyperref}
+\setmainfont{texgyreheros}[
+  Extension=.otf, UprightFont=*-regular, BoldFont=*-bold, Ligatures=NoCommon, Kerning=Off
+]
+\definecolor{ink}{gray}{0.09}
+\definecolor{secondary}{gray}{0.27}
+\hypersetup{hidelinks,pdftitle={Grégor Sternat, Freelance Software Engineer},pdfauthor={Grégor Sternat},pdflang={en}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1em}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% Keep contact information, job dates and descriptions in one continuous text flow.
+\newcommand{\sep}{\enspace\textbar{}\enspace}
+\newcommand{\area}[1]{\par\vspace{16pt}{\fontsize{14}{17}\selectfont\bfseries #1\par}\vspace{6pt}}
+\newcommand{\job}[2]{{\fontsize{12}{15.5}\selectfont\bfseries #1}\sep #2\par}
+\newcommand{\period}[2]{\vspace{2pt}#1\sep {\color{secondary}#2}\par}
+\newcommand{\point}[1]{\vspace{3pt}{\hangindent=12pt\hangafter=1\makebox[12pt][l]{\textbullet}#1\par}}
+\newcommand{\project}[3]{\href{#2}{\textbf{#1}}\sep #3\par}
+
+\begin{document}
+\color{ink}\raggedright
+\fontsize{11.2}{15.5}\selectfont
+% Keep word gaps explicit and uniform for text extractors.
+\spaceskip=3.4pt
+{\fontsize{23}{26}\selectfont\spaceskip=0pt\bfseries Grégor Sternat\par}
+\vspace{3pt}
+{\fontsize{12}{15}\selectfont Freelance software engineer\sep Paris, France\sep Open to remote work\par}
+\vspace{3pt}
+{\fontsize{11}{15}\selectfont
+\href{mailto:gregor.sternat@epitech.eu}{gregor.sternat@epitech.eu}%
+\ifdefined\phone\sep\phone\fi
+\sep\href{https://gregor-sternat.com/}{gregor-sternat.com}\par
+\href{https://github.com/gregorsternat}{github.com/gregorsternat}%
+\sep\href{https://www.linkedin.com/in/gr\%C3\%A9gor-sternat-48895727a}{linkedin.com/in/grégor-sternat-48895727a}\par}
+
+\area{Experience}
+\job{Davai}{Full-stack developer}
+\period{Freelance}{Aug 2026 - Present}
+\point{Built the entire React Native app for a connected baby monitor.}
+\point{Developed a wholesale ordering platform with Next.js, Rust and Salesforce B2B Commerce.}
+
+\vspace{4pt}
+\period{Internship}{Apr 2026 - Aug 2026}
+\point{Designed, built and deployed the baby monitor's Go backend and AWS infrastructure.}
+\point{Built a system where AI agents investigate production incidents and fix the underlying bugs.}
+
+\vspace{10pt}
+\job{Kiln}{Backend developer}
+\period{Freelance}{Sep 2025 - Feb 2026}
+\point{Designed and operated Go services that monitor blockchain validators in real time.}
+
+\vspace{4pt}
+\period{Internship}{Jul 2024 - Dec 2024}
+\point{Processed live blockchain events in Go and helped deploy monitoring services to production.}
+
+\vspace{10pt}
+\job{PoC Innovation}{Research and development engineer}
+\vspace{2pt}{\color{secondary}Apr 2024 - Sep 2025\par}
+\point{Built an oracle in Go and Solidity that connects esports data to smart contracts.}
+\point{Developed account security and recovery features for a browser wallet.}
+
+\vspace{10pt}
+\job{Epitech}{Teaching assistant}
+\period{Internship}{Feb 2025 - Jul 2025}
+\point{Mentored software engineering students through code reviews and debugging sessions.}
+
+\area{Projects}
+\project{Keyglass}{https://keyglass.dev/}{A macOS app and CLI built in Swift to manage API keys in Apple Keychain.}
+\vspace{6pt}
+\project{Dexera}{https://github.com/dexera-hq/dexera}{A trading app built in Rust and Next.js to track portfolios across multiple wallets.}
+\vspace{6pt}
+\project{Gradavia}{https://github.com/gregorsternat/gradavia}{A Rust app for comparing degree programs and admissions trends in France.}
+
+\area{Education}
+\textbf{Epitech}\sep Information Technology Expert Degree\sep Oct 2023 - Jul 2028 (expected)\par
+\vspace{6pt}
+\textbf{Lycée Campus Sainte-Thérèse (ECST)}\sep French Baccalaureate with high honors\sep 2023\par
+
+\area{Skills}
+\textbf{Programming}\sep Go, Rust, TypeScript, Swift, Python, C++, C\par
+\vspace{2pt}
+\textbf{Technologies}\sep PostgreSQL, AWS, Docker, Next.js, React Native, SwiftUI\par
+\vspace{2pt}
+\textbf{Languages}\sep French (native), English (professional working proficiency)\par
+\end{document}
