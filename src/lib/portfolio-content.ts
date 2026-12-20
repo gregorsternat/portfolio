@@ -8,14 +8,6 @@ export const projects = [
     href: "https://keyglass.dev/",
   },
   {
-    id: "dexera",
-    name: "Dexera",
-    description:
-      "A trading app that brings trades and portfolio performance across multiple wallets into one view.",
-    stack: "Rust, Next.js, Cloudflare Workers",
-    href: "https://github.com/dexera-hq/dexera",
-  },
-  {
     id: "gradavia",
     name: "Gradavia",
     description:
@@ -26,6 +18,16 @@ export const projects = [
 ]
 
 export const experience = [
+  {
+    id: "dexera",
+    company: "Dexera",
+    href: "https://usedexera.com/",
+    role: "Co-founder",
+    terms: [{ label: null, period: "Dec 2026 – Present" }],
+    work: [
+      "I’m building a trading platform with Rust, Next.js and Cloudflare Workers. It lets users review trades and track portfolio performance across multiple wallets.",
+    ],
+  },
   {
     id: "davai",
     company: "Davai",
