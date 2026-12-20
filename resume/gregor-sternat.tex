@@ -18,10 +18,10 @@
 
 % Keep contact information, job dates and descriptions in one continuous text flow.
 \newcommand{\sep}{\enspace\textbar{}\enspace}
-\newcommand{\area}[1]{\par\vspace{16pt}{\fontsize{14}{17}\selectfont\bfseries #1\par}\vspace{6pt}}
+\newcommand{\area}[1]{\par\vspace{12pt}{\fontsize{14}{17}\selectfont\bfseries #1\par}\vspace{6pt}}
 \newcommand{\job}[2]{{\fontsize{12}{15.5}\selectfont\bfseries #1}\sep #2\par}
 \newcommand{\period}[2]{\vspace{2pt}#1\sep {\color{secondary}#2}\par}
-\newcommand{\point}[1]{\vspace{3pt}{\hangindent=12pt\hangafter=1\makebox[12pt][l]{\textbullet}#1\par}}
+\newcommand{\point}[1]{\vspace{2pt}{\hangindent=12pt\hangafter=1\makebox[12pt][l]{\textbullet}#1\par}}
 \newcommand{\project}[3]{\href{#2}{\textbf{#1}}\sep #3\par}
 
 \begin{document}
@@ -41,6 +41,11 @@
 \sep\href{https://www.linkedin.com/in/gr\%C3\%A9gor-sternat-48895727a}{linkedin.com/in/grégor-sternat-48895727a}\par}
 
 \area{Experience}
+\job{\href{https://usedexera.com/}{Dexera}}{Co-founder}
+\vspace{2pt}{\color{secondary}Dec 2026 - Present\par}
+\point{Building a trading app in Rust and Next.js to track portfolio performance across multiple wallets.}
+
+\vspace{10pt}
 \job{Davai}{Full-stack developer}
 \period{Freelance}{Aug 2026 - Present}
 \point{Built the entire React Native app for a connected baby monitor.}
@@ -73,8 +78,6 @@
 
 \area{Projects}
 \project{Keyglass}{https://keyglass.dev/}{A macOS app and CLI built in Swift to manage API keys in Apple Keychain.}
-\vspace{6pt}
-\project{Dexera}{https://github.com/dexera-hq/dexera}{A trading app built in Rust and Next.js to track portfolios across multiple wallets.}
 \vspace{6pt}
 \project{Gradavia}{https://github.com/gregorsternat/gradavia}{A Rust app for comparing degree programs and admissions trends in France.}
 
